@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: resume-analyzer-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://your-app.vercel.app
+      - key: ANTHROPIC_API_KEY
+        sync: false
