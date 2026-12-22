@@ -58,19 +58,19 @@ then delete the opening and closing comment lines around this block.
 
 ```mermaid
 flowchart LR
-    A[Upload PDF or DOCX] --> B[Extract text<br/>pdfplumber / python-docx]
-    B --> C[Rule-based checks<br/>sections, contact, length]
-    B --> D[Bullet analysis<br/>verbs and numbers]
-    B --> E[Skill extraction<br/>keyword matching]
-    E --> F[Role matching<br/>10 job roles]
-    G[Job description] --> H[TF-IDF similarity<br/>scikit-learn]
+    A["Upload PDF or DOCX"] --> B["Extract text"]
+    B --> C["Structure checks"]
+    B --> D["Bullet analysis"]
+    B --> E["Skill extraction"]
+    E --> F["Role matching"]
+    G["Job description"] --> H["TF-IDF similarity"]
     E --> H
-    C --> I[Score and feedback]
+    C --> I["Score and feedback"]
     D --> I
     F --> I
     H --> I
-    I -.optional.-> J[LLM feedback<br/>summary and rewrites]
-    I --> K[React dashboard]
+    I --> K["React dashboard"]
+    I -.-> J["Optional AI feedback"]
     J --> K
 ```
 
